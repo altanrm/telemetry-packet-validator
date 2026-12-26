@@ -75,9 +75,9 @@ data/flight_log.csv            sample flight
 - finding missing or repeated sequence numbers
 - writing the valid readings to a new file
 
-## How this was made
+## About this project
 
-This is a personal project. I chose the problem it solves and decided what it should do, based on the areas I want to work in. I built it with help from Claude (Anthropic's AI assistant): we talked through the design and exchanged ideas as the project moved forward, and I got Claude's help with the code and tests wherever I needed it, which in practice was a large part of them. Every change is built and tested automatically on GitHub Actions. If something looks wrong or you have a question, feel free to open an issue.
+This is my personal project. It reads a model rocket's flight log, skips broken values and prints a summary of the flight. I worked on it together with Claude (Anthropic's AI assistant): I got ideas and support from it throughout the process, including writing the code and the tests. When the project was finished, I tested it both manually and with Claude.
 
 ## License
 
