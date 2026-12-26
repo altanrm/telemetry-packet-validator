@@ -35,6 +35,13 @@ int main(int argc, char *argv[])
             continue;
         }
 
+        const char *problem = check_reading(&r);
+        if (problem != NULL) {
+            printf("Line %d skipped: %s (%s)\n", line_number, problem, line);
+            skipped++;
+            continue;
+        }
+
         valid++;
     }
     fclose(file);
