@@ -1,0 +1,4 @@
+telemetry
+test_telemetry
+*.exe
+*.o
